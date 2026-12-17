@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Rosewell Logistics Inc. | Trucking from Georgetown, Ontario</title>
+<meta name="claude:search" content="Website for Rosewell Logistics Inc., a Canadian trucking company in Georgetown, Ontario. Pages for services (FTL tri-axle, LTL, straight truck with tailgate), about, quote request, contact, and a dispatch load board that sorts loads and opens Outlook email and calendar confirmations. Red, black and silver design.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@1,700;1,800&family=Barlow:wght@400;500;600&display=swap">
+<style>
+:root{--bg:#f6f6f7;--card:#fff;--fg:#16181d;--mut:#5b616c;--line:#dcdde1;--red:#c8102e;--redt:#fff;--dark:#101216;--sil:#b9bcc3;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1013;--card:#171a1f;--fg:#eceef1;--mut:#9aa0ab;--line:#2a2e36;--red:#e5273f}}
+:root[data-theme="dark"]{--bg:#0e1013;--card:#171a1f;--fg:#eceef1;--mut:#9aa0ab;--line:#2a2e36;--red:#e5273f}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*:before,*:after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 Barlow,system-ui,Arial,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--dark);z-index:10}
+h1,h2,h3{font-family:"Barlow Condensed","Arial Narrow",Impact,sans-serif;font-style:italic;font-weight:800;line-height:1;margin:0 0 .5em;letter-spacing:.01em}
+h1{font-size:clamp(2.8rem,8vw,5.6rem)}h2{font-size:clamp(2rem,4.5vw,3rem)}h3{font-size:1.6rem}
+a{color:var(--red)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:env(safe-area-inset-top,0px);background:var(--dark);z-index:11;border-bottom:3px solid var(--red)}
+header .wrap{display:flex;align-items:center;gap:18px;min-height:62px;flex-wrap:wrap}
+.logo{font:italic 800 1.7rem/1 "Barlow Condensed",Impact,sans-serif;color:#fff;text-decoration:none;margin-right:auto;padding:8px 0}
+.logo b{color:var(--red)}.logo small{display:block;font-size:.62rem;letter-spacing:.32em;color:var(--sil);font-weight:700}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav a{color:#d7d9de;text-decoration:none;padding:8px 12px;border-radius:6px;font-weight:600;font-size:.95rem}
+nav a:hover{color:#fff}nav a.on{background:var(--red);color:#fff}
+.btn{display:inline-block;background:var(--red);color:#fff;border:0;border-radius:6px;padding:12px 22px;font:600 1rem Barlow,sans-serif;text-decoration:none;cursor:pointer}
+.btn.alt{background:transparent;color:inherit;border:2px solid currentColor}
+.btn.sm{padding:6px 10px;font-size:.82rem}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #f2a900;outline-offset:2px}
+.hero{background:var(--dark);color:#fff;overflow:hidden;position:relative}
+.hero .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center;padding-top:70px;padding-bottom:70px}
+.hero p{color:#c4c7ce;max-width:46ch;font-size:1.15rem}
+.hero h1 span{color:var(--red)}
+.road{width:100%;height:auto;max-height:380px}
+.dash{stroke-dasharray:18 22;animation:go 1.4s linear infinite}
+@keyframes go{to{stroke-dashoffset:-40}}
+@media (prefers-reduced-motion:reduce){.dash{animation:none}}
+section.pg{padding:56px 0 72px}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:24px}
+.card.red{border-top:5px solid var(--red)}
+.lead{color:var(--mut);max-width:62ch;font-size:1.1rem}
+.band{background:var(--card);border-block:1px solid var(--line);padding:26px 0;margin-top:56px}
+.band .wrap{display:flex;gap:28px 48px;flex-wrap:wrap;justify-content:space-between}
+.band b{display:block;font:italic 800 1.5rem "Barlow Condensed",sans-serif}
+.band span{color:var(--mut);font-size:.9rem}
+label{display:block;font-weight:600;font-size:.9rem;margin-bottom:4px}
+input,select,textarea{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--fg);font:inherit}
+.f{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.full{grid-column:1/-1}
+.stats{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 14px;cursor:pointer;font:inherit;color:inherit;text-align:left}
+.stat b{display:block;font:italic 800 1.6rem/1 "Barlow Condensed",sans-serif}
+.stat.on{border-color:var(--red);box-shadow:inset 0 -4px 0 var(--red)}
+.tools{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:12px}.tools input{max-width:260px}
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--card)}
+table{border-collapse:collapse;width:100%;min-width:880px;font-size:.92rem}
+th,td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--line);vertical-align:middle}
+th{cursor:pointer;white-space:nowrap;background:var(--bg);user-select:none}
+th[aria-sort]::after{content:" \25B2";color:var(--red);font-size:.7em}th[aria-sort=descending]::after{content:" \25BC"}
+td select{width:auto;padding:4px 6px}
+.acts{display:flex;gap:6px;flex-wrap:wrap}
+.pill{display:inline-block;padding:2px 9px;border-radius:99px;font-size:.78rem;font-weight:600;background:var(--line)}
+.ok{background:#d9f2e1;color:#14522a}.go{background:#dbe7ff;color:#1b3f8c}.q{background:#fdeccb;color:#6b4300}.dn{background:#e6e7ea;color:#33363d}
+.note{font-size:.88rem;color:var(--mut)}
+.res{margin-top:16px;padding:16px;border-left:5px solid var(--red);background:var(--card);border-radius:6px}
+footer{background:var(--dark);color:#c4c7ce;padding:34px 0;font-size:.92rem}
+footer a{color:#fff}
+@media (max-width:760px){.hero .wrap{grid-template-columns:1fr;padding-top:44px}.road{max-height:220px}}
+.gp{background:#e6e7ea;color:#33363d}.gk{background:#fdeccb;color:#6b4300}.gt{background:#dbe7ff;color:#1b3f8c}.gd{background:#d9f2e1;color:#14522a}.ga{background:#fbd9de;color:#8a1022}
+td input.st{width:11.5rem;border-radius:99px;font-weight:600;font-size:.8rem;padding:4px 10px;border:0}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<a class="logo" href="#home">ROSE<b>WELL</b><small>LOGISTICS INC.</small></a>
+<nav aria-label="Main">
+<a href="#home">Home</a><a href="#services">Services</a><a href="#about">About</a><a href="#quote">Get a quote</a><a href="#portal">Dispatch portal</a><a href="#contact">Contact</a>
+</nav></div></header>
+
+<main>
+<div id="p-home">
+<div class="hero"><div class="wrap">
+<div>
+<h1>Freight on time, <span>every time.</span></h1>
+<p>Rosewell Logistics moves full truckloads, partial loads and tailgate deliveries from our base in Georgetown, Ontario. Call dispatch and talk to a person who knows where your load is.</p>
+<p><a class="btn" href="#quote">Request a quote</a> &nbsp; <a class="btn alt" href="tel:+19057669401">905 766 9401</a></p>
+</div>
+<svg class="road" viewBox="0 0 300 330" role="img" aria-label="Road curving into the distance">
+<path d="M20 320 C70 230 150 250 135 150 C128 100 150 60 160 20 L200 20 C200 70 190 110 205 150 C225 230 270 250 285 320Z" fill="#2a2d34"/>
+<path d="M152 320 C150 240 165 215 168 150 C171 100 176 60 180 20" fill="none" stroke="#fff" stroke-width="5" class="dash"/>
+<path d="M20 320 C70 230 150 250 135 150 C128 100 150 60 160 20" fill="none" stroke="#c8102e" stroke-width="5"/>
+<path d="M285 320 C270 250 225 230 205 150 C190 110 200 70 200 20" fill="none" stroke="#b9bcc3" stroke-width="5"/>
+</svg>
+</div></div>
+<div class="band"><div class="wrap">
+<div><b>FTL tri-axle</b><span>Full truckloads</span></div>
+<div><b>LTL</b><span>Less-than-truckload</span></div>
+<div><b>Straight truck</b><span>With tailgate</span></div>
+<div><b>CVOR 214-937-338</b><span>WSIB 9636622</span></div>
+</div></div>
+<section class="pg"><div class="wrap">
+<h2>Why shippers call us back</h2>
+<div class="grid">
+<div class="card red"><h3>Direct dispatch</h3><p>Phone or email dispatch and get a confirmed load, not a ticket number.</p></div>
+<div class="card red"><h3>Confirmations in writing</h3><p>Every confirmed load gets an email with pickup, delivery and rate, plus a calendar entry for the date.</p></div>
+<div class="card red"><h3>Licensed and insured</h3><p>Operating under CVOR 214-937-338 with WSIB coverage, so your freight is in compliant hands.</p></div>
+</div></div></section>
+</div>
+
+<div id="p-services" hidden><section class="pg"><div class="wrap">
+<h2>Services</h2><p class="lead">Pick the equipment that fits the freight. Not sure? Send us the details and we will recommend one.</p>
+<div class="grid">
+<div class="card red"><h3>FTL tri-axle</h3><p>Full truckload moves on tri-axle equipment for heavy or high-volume freight that needs its own truck.</p><a class="btn sm" href="#quote" data-svc="FTL tri-axle">Quote this</a></div>
+<div class="card red"><h3>LTL</h3><p>Pay for the space you use. Less-than-truckload service for pallets and partial loads.</p><a class="btn sm" href="#quote" data-svc="LTL">Quote this</a></div>
+<div class="card red"><h3>Straight truck with tailgate</h3><p>Liftgate delivery for sites with no dock: job sites, retail stores and residential addresses.</p><a class="btn sm" href="#quote" data-svc="Straight truck with tailgate">Quote this</a></div>
+</div></div></section></div>
+
+<div id="p-about" hidden><section class="pg"><div class="wrap">
+<h2>About Rosewell</h2>
+<p class="lead">Rosewell Logistics Inc. is a Canadian trucking company based at 32 Rosewell Cres., Georgetown, Ontario. We run FTL tri-axle, LTL and straight truck services, and we appreciate your business and hope to serve you better.</p>
+<div class="grid" style="margin-top:24px">
+<div class="card"><h3>Compliance</h3><p>CVOR: 214-937-338<br>WSIB: 9636622</p></div>
+<div class="card"><h3>Leadership</h3><p>Laxman Mandal (Lax), Director</p></div>
+<div class="card"><h3>Base</h3><p>Georgetown, ON L7G 0N3</p></div>
+</div></div></section></div>
+
+<div id="p-quote" hidden><section class="pg"><div class="wrap">
+<h2>Request a quote</h2><p class="lead">Tell us about the load. We save it to the dispatch portal as Quoted and prepare the email to dispatch in Outlook.</p>
+<form id="qf" class="card"><div class="f">
+<div><label for="qn">Your name / company</label><input id="qn" required></div>
+<div><label for="qe">Email</label><input id="qe" type="email" required></div>
+<div><label for="qp">Phone</label><input id="qp" type="tel"></div>
+<div><label for="qs">Service</label><select id="qs"><option>FTL tri-axle</option><option>LTL</option><option>Straight truck with tailgate</option></select></div>
+<div><label for="qo">Pickup city</label><input id="qo" required></div>
+<div><label for="qd">Delivery city</label><input id="qd" required></div>
+<div><label for="qt">Pickup date</label><input id="qt" type="date" required></div>
+<div class="full"><label for="qx">Freight details</label><textarea id="qx" rows="3" placeholder="Commodity, weight, pallets, special handling"></textarea></div>
+<div class="full"><button class="btn" type="submit">Save quote request</button></div>
+</div></form>
+<div id="qr" class="res" hidden></div>
+</div></section></div>
+
+<div id="p-portal" hidden><section class="pg"><div class="wrap" style="max-width:1280px">
+<h2>Dispatch portal</h2>
+<p class="lead">Paste your daily sheet or upload the Excel file. Loads are grouped by work day, driver and status, with Outlook email and calendar buttons on every load.</p>
+<div class="card" style="margin-bottom:16px">
+<label for="paste">Paste rows copied from Excel</label>
+<textarea id="paste" rows="3" placeholder="Copy the WORK day blocks in Excel and paste here"></textarea>
+<div class="acts" style="margin-top:10px;align-items:center"><button class="btn sm" id="impb">Import pasted rows</button><button class="btn sm alt" id="upb" type="button">Upload Excel file</button><input id="file" type="file" accept=".xlsx,.xls,.csv" hidden><span id="impmsg" class="note" role="status"></span></div></div>
+<div class="stats" id="stats"></div>
+<div class="tools">
+<select id="dsel" aria-label="Work day" style="width:auto"></select>
+<select id="vsel" aria-label="Driver" style="width:auto"></select>
+<input id="srch" type="search" placeholder="Search company, load no, city" aria-label="Search loads">
+<button class="btn sm" id="addl">Add load</button>
+<button class="btn sm" id="dsum">Email day summary</button>
+<button class="btn alt sm" id="cp">Copy for Excel</button>
+<button class="btn alt sm" id="clr">Clear all</button>
+</div>
+<p class="note" id="tot" role="status"></p>
+<form id="lf" class="card" hidden style="margin-bottom:14px"><h3 id="lt">Add load</h3><div class="f">
+<div><label for="f-day">Work day</label><input id="f-day" type="date" required></div>
+<div><label for="f-sn">#</label><input id="f-sn"></div>
+<div><label for="f-driver">Driver</label><input id="f-driver" list="dl"></div>
+<div><label for="f-company">Company</label><input id="f-company" required></div>
+<div><label for="f-no">Load no.</label><input id="f-no"></div>
+<div><label for="f-status">Status</label><input id="f-status" list="sl" placeholder="e.g. AT PKUP"></div>
+<div><label for="f-from">Pickup</label><input id="f-from"></div>
+<div><label for="f-to">Delivery</label><input id="f-to"></div>
+<div><label for="f-amount">Amount $</label><input id="f-amount" inputmode="decimal"></div>
+<div><label for="f-pay">Remarks $</label><input id="f-pay" inputmode="decimal"></div>
+<div><label><input id="f-paid" type="checkbox" style="width:auto"> Applied for payment</label></div>
+<div class="full acts"><button class="btn" type="submit">Save load</button><button class="btn alt" type="button" id="lcx">Cancel</button></div></div>
+<datalist id="dl"></datalist><datalist id="sl"><option>DELIVERED</option><option>AT PKUP</option><option>AT DEL</option><option>ON THE WAY TO DEL</option><option>DEL TOMORROW</option><option>LOADED</option><option>NOT DONE</option></datalist></form>
+<div id="bk" class="card acts" hidden style="margin-bottom:12px;align-items:center"><b id="bn"></b><input id="bs" list="sl" placeholder="New status" aria-label="New status" style="width:12rem"><button class="btn sm" id="bsa">Set status</button><button class="btn sm alt" id="bpd">Mark paid</button><button class="btn sm alt" id="bdl">Delete selected</button><button class="btn sm alt" id="bcl">Clear selection</button></div>
+<p id="un" class="res" hidden role="status"></p>
+<div class="tw"><table style="min-width:1250px"><thead><tr id="th"></tr></thead><tbody id="tb"></tbody></table></div>
+<p class="note">Status text is grouped automatically (for example &ldquo;ETA TO DEL 6PM&rdquo; counts as In transit, &ldquo;100$ REVISED&rdquo; as Needs attention). Edit any status or tick Paid in the table. Data stays in this browser only and is not password protected. Shared, secure two-way Outlook sync needs a Microsoft 365 connection built by a developer.</p>
+</div></section></div>
+
+<div id="p-contact" hidden><section class="pg"><div class="wrap">
+<h2>Contact dispatch</h2>
+<div class="grid">
+<div class="card red"><h3>Phone</h3><p>Office: <a href="tel:+19057669401">905 766 9401</a><br>Office: <a href="tel:+19056659535">905 665 9535</a><br>Mobile: <a href="tel:+16477781982">647 778 1982</a></p></div>
+<div class="card red"><h3>Email</h3><p><a href="mailto:dispatch@rosewelllogistics.com">dispatch@rosewelllogistics.com</a></p></div>
+<div class="card red"><h3>Address</h3><p>Rosewell Logistics Inc.<br>32 Rosewell Cres.<br>Georgetown, ON L7G 0N3</p></div>
+</div></div></section></div>
+</main>
+
+<footer><div class="wrap">Rosewell Logistics Inc. · 32 Rosewell Cres., Georgetown, ON L7G 0N3 · CVOR 214-937-338 · WSIB 9636622 · <a href="mailto:dispatch@rosewelllogistics.com">dispatch@rosewelllogistics.com</a></div></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const MAIL='dispatch@rosewelllogistics.com',PAGES=['home','services','about','quote','portal','contact'];
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const enc=encodeURIComponent,num=x=>parseFloat(String(x).replace(/[^0-9.]/g,''))||0;
+const G=[['Pending','gp'],['At pickup','gk'],['In transit','gt'],['Delivered','gd'],['Needs attention','ga']],GC=Object.fromEntries(G);
+const COLS=[['day','Day'],['sn','#'],['driver','Driver'],['company','Company'],['no','Load no.'],['grp','Status'],['from','Pickup'],['to','Delivery'],['amount','Amount'],['pay','Remarks $'],['paid','Paid']];
+const sel=new Set();let arm='',undo=null,vis=[];let loads=[],sort={k:'day',dir:-1},gf='All',df='',vf='',clr=0;
+try{loads=JSON.parse(localStorage.getItem('rw-sheet')||'[]')}catch(e){}
+const save=()=>{try{localStorage.setItem('rw-sheet',JSON.stringify(loads))}catch(e){}};
+const grp=s=>{s=(s||'').toUpperCase();
+if(/NOT DONE|REVIS|WAITING|ADDITIONAL|ASKED|HANDOVER|DROPPED/.test(s))return 'Needs attention';
+if(/DELIVERED/.test(s))return 'Delivered';
+if(/PKUP|PICKUP|START/.test(s))return 'At pickup';
+if(/AT DEL|ETA|WAY|DEL |LOADED/.test(s))return 'In transit';
+return 'Pending'};
+const toks=d=>d.replace(/\(.*?\)/g,'').split(/\s*[+\/]\s*/).map(x=>x.trim().toUpperCase()).filter(Boolean);
+const mk=(s,b,t='')=>({web:`https://outlook.office.com/mail/deeplink/compose?to=${enc(t)}&subject=${enc(s)}&body=${enc(b)}`,app:`mailto:${t}?subject=${enc(s)}&body=${enc(b)}`});
+const line=l=>`${l.company} | ${l.no} | ${l.from} to ${l.to} | ${l.amount?'$'+l.amount:'-'} | ${l.driver} | ${l.status||'Pending'}`;
+const lbody=l=>`Load ${l.no} (${l.company})\nWork day: ${l.day}\nDriver: ${l.driver}\nPickup: ${l.from}\nDelivery: ${l.to}\nAmount: ${l.amount?'$'+l.amount+' CAD':'To be confirmed'}\nStatus: ${l.status||'Pending'}\n\nRosewell Logistics Inc.\nCVOR 214-937-338 | Dispatch 905 766 9401`;
+const lmail=l=>mk(`Rosewell load ${l.no}: ${l.from} to ${l.to}`,lbody(l));
+const lcal=l=>`https://outlook.office.com/calendar/0/deeplink/compose?path=/calendar/action/compose&rru=addevent&subject=${enc('Load '+l.no+' - '+l.company+' ('+l.driver+')')}&startdt=${l.day}T08:00:00&enddt=${l.day}T09:00:00&location=${enc(l.from)}&body=${enc(lbody(l))}`;
+
+function route(){let h=location.hash.slice(1);if(!PAGES.includes(h))h='home';
+PAGES.forEach(p=>$('#p-'+p).hidden=p!==h);
+$$('nav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+h));
+document.title=(h==='home'?'':h[0].toUpperCase()+h.slice(1)+' | ')+'Rosewell Logistics Inc.';scrollTo(0,0)}
+addEventListener('hashchange',route);
+
+function parse(rows){let day=new Date().toISOString().slice(0,10),a=0,u=0,last='';
+for(const r0 of rows){const r=Array.from(r0,c=>String(c??'').trim());
+const w=r.join(' ').match(/WORK\s+(\d{1,2})-(\d{1,2})-(\d{4})/i);
+if(w){day=`${w[3]}-${w[2].padStart(2,'0')}-${w[1].padStart(2,'0')}`;continue}
+if(/^SN$/i.test(r[1])||/driver/i.test(r[2]||''))continue;
+const [,sn,driver,company,no,status,from,to,amt,pay,app]=r;
+if((!driver&&!company)||(!company&&!no))continue;
+const l={id:Date.now()+Math.random(),day,sn:sn||'',driver:driver||'',company:company||'',no:no||'',status:status||'',from:from||'',to:to||'',amount:num(amt),pay:num(pay),paid:!!app};
+const x=loads.find(o=>o.day===day&&o.no&&o.no===l.no&&o.driver.toUpperCase()===l.driver.toUpperCase());
+if(x){l.id=x.id;l.paid=x.paid||l.paid;Object.assign(x,l);u++}else{loads.push(l);a++}last=day>last?day:last}
+save();if(last)df=last;return `Added ${a} loads, updated ${u}.`}
+$('#impb').onclick=()=>{const t=$('#paste').value;$('#impmsg').textContent=t.trim()?parse(t.split(/\r?\n/).map(x=>x.split('\t'))):'Paste rows first.';$('#paste').value='';render()};
+$('#upb').onclick=()=>$('#file').click();
+$('#file').onchange=async e=>{const f=e.target.files[0];if(!f)return;
+try{if(!window.XLSX)throw 0;const wb=XLSX.read(await f.arrayBuffer());let rows=[];wb.SheetNames.forEach(n=>rows=rows.concat(XLSX.utils.sheet_to_json(wb.Sheets[n],{header:1,raw:false,defval:''})));
+$('#impmsg').textContent=parse(rows)}catch(x){$('#impmsg').textContent='Could not read that file. Copy the cells in Excel and paste them above instead.'}
+e.target.value='';render()};
+
+function base(){const q=$('#srch').value.toLowerCase();
+return loads.filter(l=>(!df||l.day===df)&&(!vf||toks(l.driver).includes(vf))&&(!q||[l.company,l.no,l.from,l.to,l.driver].join(' ').toLowerCase().includes(q)))}
+const dayF=d=>d?new Date(d+'T12:00').toLocaleDateString('en-CA',{weekday:'short',month:'short',day:'numeric'}):'';
+function render(){
+const days=[...new Set(loads.map(l=>l.day))].sort().reverse(),drs=[...new Set(loads.flatMap(l=>toks(l.driver)))].sort();
+if(df&&!days.includes(df))df='';
+$('#dsel').innerHTML='<option value="">All days</option>'+days.map(d=>`<option value="${d}" ${d===df?'selected':''}>${dayF(d)}</option>`).join('');
+$('#vsel').innerHTML='<option value="">All drivers</option>'+drs.map(d=>`<option ${d===vf?'selected':''}>${esc(d)}</option>`).join('');
+const b=base(),cnt=g=>b.filter(l=>grp(l.status)===g).length;
+$('#stats').innerHTML=`<button class="stat ${gf==='All'?'on':''}" data-f="All"><b>${b.length}</b>All loads</button>`+G.map(([g])=>`<button class="stat ${gf===g?'on':''}" data-f="${g}"><b>${cnt(g)}</b>${g}</button>`).join('');
+const rows=b.filter(l=>gf==='All'||grp(l.status)===gf).sort((x,y)=>{const k=sort.k,f=l=>k==='grp'?G.findIndex(g=>g[0]===grp(l.status)):l[k];let p=f(x),q=f(y);
+const c=(typeof p==='number'||typeof p==='boolean')?(+p)-(+q):String(p).localeCompare(String(q),undefined,{numeric:true});return (c||x.driver.localeCompare(y.driver))*sort.dir});
+vis=rows;sel.forEach(i=>{if(!loads.some(l=>String(l.id)===i))sel.delete(i)});$('#th').innerHTML='<th style="cursor:default"><input type="checkbox" id="all" style="width:auto" aria-label="Select all" '+(vis.length&&vis.every(l=>sel.has(String(l.id)))?'checked':'')+'></th>'+COLS.map(([k,n])=>`<th data-k="${k}" ${sort.k===k?`aria-sort="${sort.dir>0?'ascending':'descending'}"`:''}>${n}</th>`).join('')+'<th style="cursor:default">Actions</th>';
+$('#tot').textContent=`${rows.length} loads | $${rows.reduce((s,l)=>s+l.amount,0).toLocaleString()} total amount | ${rows.filter(l=>l.paid).length} marked paid`;
+$('#tb').innerHTML=rows.length?rows.map(l=>{const g=grp(l.status),m=lmail(l);return `<tr><td><input type="checkbox" style="width:auto" data-sel="${l.id}" ${sel.has(String(l.id))?'checked':''} aria-label="Select ${esc(l.no)}"></td><td>${dayF(l.day)}</td><td>${esc(l.sn)}</td><td>${esc(l.driver)}</td><td>${esc(l.company)}</td><td><b>${esc(l.no)}</b></td>
+<td><input class="st ${GC[g]}" data-id="${l.id}" data-e="status" value="${esc(l.status||'Pending')}" aria-label="Status for ${esc(l.no)}"></td><td>${esc(l.from)}</td><td>${esc(l.to)}</td><td>${l.amount?'$'+l.amount:'-'}</td><td>${l.pay?'$'+l.pay:''}</td>
+<td><input type="checkbox" style="width:auto" data-id="${l.id}" data-e="paid" ${l.paid?'checked':''} aria-label="Paid ${esc(l.no)}"></td>
+<td><div class="acts"><a class="btn sm" target="_blank" rel="noopener" href="${m.web}">Email</a><a class="btn sm alt" target="_blank" rel="noopener" href="${lcal(l)}">Calendar</a><a class="btn sm alt" href="${m.app}">Desktop</a><button class="btn sm alt" data-act="edit" data-id="${l.id}">Edit</button><button class="btn sm alt" data-act="dup" data-id="${l.id}">Copy</button><button class="btn sm alt" data-act="del" data-id="${l.id}">${arm===String(l.id)?'Confirm delete':'Delete'}</button></div></td></tr>`}).join(''):'<tr><td colspan="14">No loads yet. Paste your Excel rows, upload the file, or use Add load.</td></tr>';bulk()}
+
+$('#stats').onclick=e=>{const b=e.target.closest('[data-f]');if(b){gf=b.dataset.f;render()}};
+$('#th').onclick=e=>{const k=e.target.dataset.k;if(!k)return;sort=sort.k===k?{k,dir:-sort.dir}:{k,dir:1};render()};
+$('#tb').onchange=e=>{const t=e.target;if(t.dataset.sel){t.checked?sel.add(t.dataset.sel):sel.delete(t.dataset.sel);render();return}const l=loads.find(o=>String(o.id)===t.dataset.id);if(!l)return;
+if(t.dataset.e==='paid')l.paid=t.checked;else l.status=t.value;save();render()};
+$('#dsel').onchange=e=>{df=e.target.value;render()};$('#vsel').onchange=e=>{vf=e.target.value;render()};$('#srch').oninput=render;
+$('#dsum').onclick=()=>{const b=base();if(!b.length)return;const m=mk(`Rosewell dispatch summary ${df?dayF(df):'all days'}${vf?' - '+vf:''}`,`Loads: ${b.length}\n\n`+b.map(line).join('\n'),MAIL);
+window.open(m.web,'_blank','noopener')};
+$('#cp').onclick=async()=>{const t=base().map(l=>[l.day,l.sn,l.driver,l.company,l.no,l.status,l.from,l.to,l.amount||'',l.pay||'',l.paid?'PAID':''].join('\t')).join('\n');
+try{await navigator.clipboard.writeText(t);$('#cp').textContent='Copied'}catch(e){$('#cp').textContent='Copy blocked'}setTimeout(()=>$('#cp').textContent='Copy for Excel',1800)};
+$('#clr').onclick=()=>{if(!clr){clr=1;$('#clr').textContent='Click again to delete all';setTimeout(()=>{clr=0;$('#clr').textContent='Clear all'},3000)}else{loads=[];save();clr=0;$('#clr').textContent='Clear all';render()}};
+
+$('#qf').onsubmit=e=>{e.preventDefault();
+const l={id:Date.now()+Math.random(),day:$('#qt').value,sn:'',driver:'',company:$('#qn').value,no:'Q-'+String(Date.now()).slice(-6),status:'QUOTED',from:$('#qo').value,to:$('#qd').value,amount:0,pay:0,paid:false};
+loads.push(l);save();render();
+const m=mk(`Quote request ${l.no}: ${l.from} to ${l.to}`,`Customer: ${$('#qn').value}\nEmail: ${$('#qe').value}\nPhone: ${$('#qp').value}\nService: ${$('#qs').value}\nPickup: ${l.from} on ${l.day}\nDelivery: ${l.to}\nDetails: ${$('#qx').value}`,MAIL);
+const r=$('#qr');r.hidden=false;
+r.innerHTML=`<b>Quote ${esc(l.no)} saved.</b> Send it to dispatch so we can price it:<div class="acts" style="margin-top:10px"><a class="btn sm" target="_blank" rel="noopener" href="${m.web}">Send in Outlook</a><a class="btn sm alt" href="${m.app}">Open desktop app</a><a class="btn sm alt" href="#portal">View in portal</a></div>`;
+e.target.reset()};
+$$('[data-svc]').forEach(a=>a.addEventListener('click',()=>{$('#qs').value=a.dataset.svc}));
+const F=['day','sn','driver','company','no','status','from','to','amount','pay'];
+function showForm(l,isNew){const f=$('#lf');f.hidden=false;f.dataset.id=(l&&!isNew)?l.id:'';
+$('#lt').textContent=(l&&!isNew)?'Edit load '+l.no:(l?'Copy load':'Add load');
+$('#dl').innerHTML=[...new Set(loads.flatMap(x=>toks(x.driver)))].map(d=>`<option>${esc(d)}</option>`).join('');
+F.forEach(k=>$('#f-'+k).value=l?(l[k]||''):(k==='day'?(df||new Date().toISOString().slice(0,10)):''));
+$('#f-paid').checked=!!(l&&!isNew&&l.paid);
+if(l&&isNew){$('#f-no').value='';$('#f-status').value=''}
+f.scrollIntoView({block:'center'});$('#f-company').focus()}
+$('#addl').onclick=()=>showForm(null,true);
+$('#lcx').onclick=()=>{$('#lf').hidden=true};
+$('#lf').onsubmit=e=>{e.preventDefault();const id=e.target.dataset.id,d={};
+F.forEach(k=>d[k]=$('#f-'+k).value.trim());d.amount=num(d.amount);d.pay=num(d.pay);d.paid=$('#f-paid').checked;
+if(id)Object.assign(loads.find(o=>String(o.id)===id),d);else loads.push({id:Date.now()+Math.random(),...d});
+df=d.day;vf='';gf='All';$('#srch').value='';save();e.target.hidden=true;render()};
+function bulk(){$('#bk').hidden=!sel.size;$('#bn').textContent=sel.size+' selected'}
+function gone(ids){const rem=loads.filter(l=>ids.has(String(l.id)));loads=loads.filter(l=>!ids.has(String(l.id)));undo=rem;save();sel.clear();arm='';
+const u=$('#un');u.hidden=false;u.innerHTML=`Deleted ${rem.length} load${rem.length>1?'s':''}. <button class="btn sm" id="ub">Undo</button>`;render()}
+$('#un').onclick=e=>{if(e.target.id==='ub'&&undo){loads.push(...undo);undo=null;save();$('#un').hidden=true;render()}};
+$('#tb').onclick=e=>{const b=e.target.closest('[data-act]');if(!b)return;const id=b.dataset.id,l=loads.find(o=>String(o.id)===id);if(!l)return;
+if(b.dataset.act==='edit')showForm(l);
+else if(b.dataset.act==='dup')showForm(l,true);
+else if(arm===id)gone(new Set([id]));
+else{arm=id;render();setTimeout(()=>{if(arm===id){arm='';render()}},3000)}};
+$('#th').onchange=e=>{if(e.target.id!=='all')return;vis.forEach(l=>e.target.checked?sel.add(String(l.id)):sel.delete(String(l.id)));render()};
+$('#bsa').onclick=()=>{const v=$('#bs').value.trim();loads.forEach(l=>{if(sel.has(String(l.id)))l.status=v});save();render()};
+$('#bpd').onclick=()=>{loads.forEach(l=>{if(sel.has(String(l.id)))l.paid=true});save();render()};
+$('#bcl').onclick=()=>{sel.clear();render()};
+$('#bdl').onclick=()=>{if(arm==='bulk'){gone(new Set(sel));$('#bdl').textContent='Delete selected'}else{arm='bulk';$('#bdl').textContent='Click again to delete';setTimeout(()=>{if(arm==='bulk'){arm='';$('#bdl').textContent='Delete selected'}},3000)}};
+route();render();
+</script>
+</body>
+</html>
