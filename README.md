@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Rosewell Logistics Inc. — Laravel Website + Dispatch Portal
 
 This is a **standalone, independent Laravel 12 application** for Rosewell Logistics Inc. It is designed to run beside the existing Rosewell website without replacing it. It includes its own source repository, Render Web Service, PostgreSQL database, users, quote records and dispatch loads. It keeps the red / black / silver brand style and the original public website sections.
@@ -174,3 +175,6 @@ Use **Today’s Dispatch** at `/dispatch/today` for the current Toronto business
 - The database enforces this uniqueness, while the add/edit form reports a helpful validation error before save. Re-imports match by load number globally rather than by date + driver.
 - When the uniqueness migration encounters older duplicate records, it consolidates them and saves each removed row's original data in `dispatch_load_duplicate_archives` for audit/recovery reference.
 - Today's Dispatch keeps loads with an empty driver in the daily index. They are highlighted as **UNASSIGNED / RETURN**, with a dedicated driver filter and an unassigned-load count.
+=======
+# rosewell-logistics-portal
+>>>>>>> 6acc9e036bc42ac54fc8375305b59bf32f28af67
