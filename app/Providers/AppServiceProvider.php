@@ -9,14 +9,15 @@ class AppServiceProvider extends ServiceProvider
 {
     public function register(): void
     {
-        // Application services are resolved through Laravel's container.
+        //
     }
 
     public function boot(): void
     {
-        // No runtime customization required.
-        if (app()->environment('production')) {
-        URL::forceHttps();
-    }
+        $appUrl = (string) config('app.url');
+
+        if (str_starts_with($appUrl, 'https://')) {
+            URL::forceScheme('https');
+        }
     }
 }
