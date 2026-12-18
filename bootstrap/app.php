@@ -14,6 +14,7 @@ return Application::configure(basePath: dirname(__DIR__))
     ->withMiddleware(function (Middleware $middleware): void {
         // Keep Laravel's built-in web, CSRF and auth middleware, but send
         // unauthenticated dispatch requests to our custom staff login page.
+        $middleware->trustProxies(at: '*');
         $middleware->redirectGuestsTo(fn () => route('dispatch.login'));
         $middleware->alias(['role' => EnsureRole::class]);
         $middleware->redirectUsersTo(fn () => route('dispatch.index'));
